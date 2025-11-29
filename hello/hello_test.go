@@ -20,7 +20,7 @@ func TestHello(t *testing.T) {
 
 func assertCorrectMessage(t testing.TB, got, want string) {
 	// To tell the test suite that this method is a helper.
-  // By doing this, when it fails, the line number reported
+	// By doing this, when it fails, the line number reported
 	// will be in our function call rather than inside our test helper.
 	t.Helper()
 
